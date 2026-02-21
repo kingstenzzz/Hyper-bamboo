@@ -40,11 +40,11 @@
   "phalanx_byz_no": 1,
   "phalanx_open_latency": 0,
   "themis": {
-    "enabled": false,
+    "enabled": true,
     "proposal_wait": 300
   },
   "hyperg": {
-    "enabled": true,
+    "enabled": false,
     "gamma": 0.8,
     "delta": 5,
     "proposal_wait": 100
